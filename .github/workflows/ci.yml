@@ -1,0 +1,36 @@
+name: CI & Zero-Egress Self-Scan
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-self-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Run pure-stdlib unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Install pytest and run pytest suite
+        run: |
+          python3 -m pip install --quiet pytest
+          pytest -v
+
+      - name: Run Liebreich Zero-Egress Gate self-scan
+        uses: ./
+        with:
+          path: "."
+          fail-on: "low"
+          sarif-out: "/tmp/liebreich-self-scan.sarif.json"
+          summary-out: "/tmp/liebreich-self-scan-summary.md"
+          evidence-out: "/tmp/liebreich-self-scan-evidence.json"
+
+      - name: Verify self-scan evidence receipt offline
+        run: python3 src/liebreich_gate.py --verify-evidence /tmp/liebreich-self-scan-evidence.json

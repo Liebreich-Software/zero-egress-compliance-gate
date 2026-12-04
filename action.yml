@@ -1,0 +1,97 @@
+name: "Liebreich Zero-Egress Security & EU Compliance Gate"
+author: "Liebreich Software"
+description: "100% Zero-Egress secret, security-invariant & DORA/NIS2/EU AI Act gate with SARIF 2.1.0 and signed audit receipts."
+branding:
+  icon: "shield"
+  color: "blue"
+
+inputs:
+  path:
+    description: "Repository path to scan"
+    required: false
+    default: "."
+  fail-on:
+    description: "Minimum finding severity that fails the gate (high, medium, low, none)"
+    required: false
+    default: "high"
+  sarif-out:
+    description: "Output path for SARIF 2.1.0 JSON report"
+    required: false
+    default: "liebreich-gate.sarif.json"
+  summary-out:
+    description: "Output path for Markdown summary"
+    required: false
+    default: "liebreich-gate-summary.md"
+  evidence-out:
+    description: "Output path for SHA-256/Ed25519 tamper-evident audit receipt JSON"
+    required: false
+    default: "liebreich-gate-evidence.json"
+  include-fixtures:
+    description: "Set to 'true' to scan fixture directories for secret patterns"
+    required: false
+    default: "false"
+  signing-key-env:
+    description: "Optional environment variable name containing a 64-hex-char Ed25519 32-byte seed"
+    required: false
+    default: ""
+
+outputs:
+  sarif-path:
+    description: "Path to generated SARIF 2.1.0 file"
+    value: ${{ steps.scan.outputs.sarif-path }}
+  summary-path:
+    description: "Path to generated Markdown summary file"
+    value: ${{ steps.scan.outputs.summary-path }}
+  evidence-path:
+    description: "Path to generated tamper-evident audit receipt JSON"
+    value: ${{ steps.scan.outputs.evidence-path }}
+  findings-count:
+    description: "Total number of findings"
+    value: ${{ steps.scan.outputs.findings-count }}
+  high-count:
+    description: "Number of HIGH severity findings"
+    value: ${{ steps.scan.outputs.high-count }}
+  medium-count:
+    description: "Number of MEDIUM severity findings"
+    value: ${{ steps.scan.outputs.medium-count }}
+  low-count:
+    description: "Number of LOW severity findings"
+    value: ${{ steps.scan.outputs.low-count }}
+  gate-status:
+    description: "Gate decision (PASS or FAIL)"
+    value: ${{ steps.scan.outputs.gate-status }}
+  evidence-sha256:
+    description: "Canonical SHA-256 digest of the audit receipt"
+    value: ${{ steps.scan.outputs.evidence-sha256 }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Run Liebreich Zero-Egress Gate (Pure Python 3 Stdlib)
+      id: scan
+      shell: bash
+      env:
+        LIEBREICH_ACTION_PATH: ${{ github.action_path }}
+        INPUT_PATH: ${{ inputs.path }}
+        INPUT_FAIL_ON: ${{ inputs.fail-on }}
+        INPUT_SARIF_OUT: ${{ inputs.sarif-out }}
+        INPUT_SUMMARY_OUT: ${{ inputs.summary-out }}
+        INPUT_EVIDENCE_OUT: ${{ inputs.evidence-out }}
+        INPUT_INCLUDE_FIXTURES: ${{ inputs.include-fixtures }}
+        INPUT_SIGNING_KEY_ENV: ${{ inputs.signing-key-env }}
+      run: |
+        set -euo pipefail
+        ARGS=(
+          "--path" "${INPUT_PATH}"
+          "--fail-on" "${INPUT_FAIL_ON}"
+          "--sarif-out" "${INPUT_SARIF_OUT}"
+          "--summary-out" "${INPUT_SUMMARY_OUT}"
+          "--evidence-out" "${INPUT_EVIDENCE_OUT}"
+        )
+        if [ "${INPUT_INCLUDE_FIXTURES}" = "true" ]; then
+          ARGS+=("--include-fixtures")
+        fi
+        if [ -n "${INPUT_SIGNING_KEY_ENV}" ]; then
+          ARGS+=("--signing-key-env" "${INPUT_SIGNING_KEY_ENV}")
+        fi
+        python3 "${LIEBREICH_ACTION_PATH}/src/liebreich_gate.py" "${ARGS[@]}"
