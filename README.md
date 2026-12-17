@@ -105,6 +105,23 @@ python3 src/liebreich_gate.py --verify-evidence liebreich-gate-evidence.json
 
 ---
 
+## Zero-Egress Atlassian Marketplace Companion Suite (Free for 1–10 Users)
+
+Running compliance workflows in **Jira Cloud** or **Confluence Cloud**? Extend this zero-egress CI gate with our **14 live commercial Atlassian Forge apps** (100% inside Atlassian Cloud — `0` external egress domains, `0` third-party LLM APIs):
+
+| Product | Platform | Compliance / Workflow Scope | Direct Marketplace Install |
+| :--- | :--- | :--- | :--- |
+| **AIActVault** | Confluence Cloud | EU AI Act (2024/1689) system register, Art. 5/6 risk lattice, Art. 27 FRIA & Art. 4 literacy | [Install Free (1–10 Users)](https://marketplace.atlassian.com/apps/3301040444) |
+| **ZeroLeak DLP (Jira)** | Jira & JSM | Secret & PII scanner (AWS/GitHub/Stripe keys, IBANs, cards, tax IDs) — zero plaintext retention | [Install Free (1–10 Users)](https://marketplace.atlassian.com/apps/462330006) |
+| **ZeroLeak DLP (Confluence)** | Confluence Cloud | Real-time secret & PII detection with SHA-256 auditor evidence inside Confluence | [Install Free (1–10 Users)](https://marketplace.atlassian.com/apps/4030963331) |
+| **AssetVault IT** | Jira Cloud | Zero-egress ITAM & CMDB: hardware, SaaS spend, TLS cert & renewal alerts (<30d) | [Install Free (1–10 Users)](https://marketplace.atlassian.com/apps/663331649) |
+| **RiskVault ISO** | Jira Cloud | ISO 27001 & EU DORA risk register with 5×5 matrix & tamper-evident exports | [Install Free (1–10 Users)](https://marketplace.atlassian.com/apps/4263322787) |
+| **PolicyGate ISO** | Confluence Cloud | Version-bound policy approvals & Read & Understood attestations for ISO 27001 / SOC 2 | [Install Free (1–10 Users)](https://marketplace.atlassian.com/apps/2670390759) |
+
+Browse all 14 live zero-egress apps at **[liebreichsoftware.com/apps/](https://liebreichsoftware.com/apps/)** · Instant WCAG 2.2 AA (BFSG/EAA), GDPR & DORA web audits at **[liebreichsoftware.com/pricing/](https://liebreichsoftware.com/pricing/)**.
+
+---
+
 ## Plans & Licensing Tiers
 
 | Plan | Price | Target Audience | Included Capabilities |
