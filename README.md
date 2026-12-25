@@ -107,7 +107,7 @@ python3 src/liebreich_gate.py --verify-evidence liebreich-gate-evidence.json
 
 ## Zero-Egress Atlassian Marketplace Companion Suite (Free for 1–10 Users)
 
-Running compliance workflows in **Jira Cloud** or **Confluence Cloud**? Extend this zero-egress CI gate with our **14 live commercial Atlassian Forge apps** (100% inside Atlassian Cloud — `0` external egress domains, `0` third-party LLM APIs):
+Running compliance workflows in **Jira Cloud** or **Confluence Cloud**? Extend this zero-egress CI gate with our **19 live `Runs on Atlassian` Forge apps** (100% inside Atlassian Cloud — `0` external egress domains, `0` third-party LLM APIs):
 
 | Product | Platform | Compliance / Workflow Scope | Direct Marketplace Install |
 | :--- | :--- | :--- | :--- |
@@ -118,17 +118,18 @@ Running compliance workflows in **Jira Cloud** or **Confluence Cloud**? Extend t
 | **RiskVault ISO** | Jira Cloud | ISO 27001 & EU DORA risk register with 5×5 matrix & tamper-evident exports | [Install Free (1–10 Users)](https://marketplace.atlassian.com/apps/4263322787) |
 | **PolicyGate ISO** | Confluence Cloud | Version-bound policy approvals & Read & Understood attestations for ISO 27001 / SOC 2 | [Install Free (1–10 Users)](https://marketplace.atlassian.com/apps/2670390759) |
 
-Browse all 14 live zero-egress apps at **[liebreichsoftware.com/apps/](https://liebreichsoftware.com/apps/)** · Instant WCAG 2.2 AA (BFSG/EAA), GDPR & DORA web audits at **[liebreichsoftware.com/pricing/](https://liebreichsoftware.com/pricing/)**.
+Browse all 19 live zero-egress apps at **[liebreichsoftware.com/apps/](https://liebreichsoftware.com/apps/)** · Instant WCAG 2.2 AA (BFSG/EAA), GDPR & DORA web audits at **[liebreichsoftware.com/pricing/](https://liebreichsoftware.com/pricing/)**.
 
 ---
 
-## Plans & Licensing Tiers
+## License & Companion Compliance Services
 
-| Plan | Price | Target Audience | Included Capabilities |
-| :--- | :--- | :--- | :--- |
-| **Free Open-Source** | `$0 / mo` | Public OSS repositories & individual developers | Full zero-egress CLI & composite Action (`LSEC`, `LINV`, `LEUC` checks), SARIF 2.1.0 output, Markdown `$GITHUB_STEP_SUMMARY`, SHA-256 canonical audit receipt. |
-| **Team** | `$99 / mo` | Growing SaaS & EU-regulated engineering teams (up to 25 devs / unlimited private repos) | Everything in Free + RFC 8032 Ed25519 signed audit receipts for private repos, CI policy presets (`--fail-on medium`), custom EU AI Act inventory templates, priority issue SLA. |
-| **Enterprise** | `$299 / mo` | Financial institutions (DORA), critical infrastructure (NIS2), and AI providers (EU AI Act) | Everything in Team + unlimited seats & GitHub Enterprise Server support, auditor-ready DORA/NIS2/EU AI Act evidence packs, custom invariant rule packs, dedicated compliance onboarding. |
+- **This Action & CLI (`zero-egress-compliance-gate`):** **€0 (MIT Open-Source)** — full zero-egress CLI & composite GitHub Action (`LSEC`, `LINV`, `LEUC` checks), SARIF 2.1.0 output, Markdown `$GITHUB_STEP_SUMMARY`, and SHA-256 / Ed25519 audit receipts on your own runner.
+- **EU Compliance Web Audits & APIs (GDPR, WCAG 2.2 / BFSG, NIS2/DORA):** [liebreichsoftware.com/pricing/](https://liebreichsoftware.com/pricing/) *(all prices are final prices per § 19 UStG, no VAT charged)*.
+- **German `01.01.2027` E-Invoicing (`XRechnung 3.0.2` / `ZUGFeRD 2.3`):**
+  - **Free Online RAM-Only Validator (German Server-RAM · up to 6 MB ZUGFeRD PDF / 2 MB XML · 0 disk storage) + 19 € Open-Source KoSIT v1.6.3 Report (§ 19 UStG final price):** [liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/)
+  - **19 € Technical Single-Error Diagnosis (0 invoice upload · § 19 UStG final price):** [liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/#diagnose-ohne-rechnung](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/#diagnose-ohne-rechnung)
+  - **48h Rejected ERP Export Diagnosis & KoSIT Fix (`390 €` final price, § 19 UStG):** [EN](https://liebreichsoftware.com/en/germany-einvoicing-2027-xrechnung-fix/) · [CI Release Gate (`99 €`/`199 €`/mo, § 19 UStG)](https://liebreichsoftware.com/de/e-rechnung-release-gate/) · [XRechnung GitHub Action (`v1.2.0`)](https://github.com/Liebreich-Software/xrechnung-en16931-action)
 
 ---
 
