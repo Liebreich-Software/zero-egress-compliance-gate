@@ -129,7 +129,7 @@ Browse all 19 live zero-egress apps at **[liebreichsoftware.com/apps/](https://l
 - **German `01.01.2027` E-Invoicing (`XRechnung 3.0.2` / `ZUGFeRD 2.3`):**
   - **Free Online RAM-Only Validator (German Server-RAM · up to 6 MB ZUGFeRD PDF / 2 MB XML · 0 disk storage) + 19 € Open-Source KoSIT v1.6.3 Report (§ 19 UStG final price):** [liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/)
   - **19 € Technical Single-Error Diagnosis (0 invoice upload · § 19 UStG final price):** [liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/#diagnose-ohne-rechnung](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/#diagnose-ohne-rechnung)
-  - **48h Rejected ERP Export Diagnosis & KoSIT Fix (`390 €` final price, § 19 UStG):** [EN](https://liebreichsoftware.com/en/germany-einvoicing-2027-xrechnung-fix/) · [CI Release Gate (`99 €`/`199 €`/mo, § 19 UStG)](https://liebreichsoftware.com/de/e-rechnung-release-gate/) · [XRechnung GitHub Action (`v1.2.0`)](https://github.com/Liebreich-Software/xrechnung-en16931-action)
+  - **48h-Fixpaket (`390 €` final price, § 19 UStG — bis zu 5 anonymisierte Musterdateien, CI-Check, 30 Tage Regression-Check, Stripe oder B2B-Rechnung):** [DE](https://liebreichsoftware.com/de/e-rechnung-48h-fix/) · [EN](https://liebreichsoftware.com/en/germany-einvoicing-2027-xrechnung-fix/) · [23 German Error-Fix Guides & 26 Auto-Fix Rules](https://liebreichsoftware.com/tools/de/xrechnung-fehler/) · [CI Release Gate (`99 €`/`199 €`/mo, § 19 UStG)](https://liebreichsoftware.com/de/e-rechnung-release-gate/) · [XRechnung GitHub Action (`v1.2.0`)](https://github.com/Liebreich-Software/xrechnung-en16931-action)
 
 ---
 
