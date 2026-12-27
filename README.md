@@ -125,7 +125,7 @@ Browse all 19 live zero-egress apps at **[liebreichsoftware.com/apps/](https://l
 ## License & Companion Compliance Services
 
 - **This Action & CLI (`zero-egress-compliance-gate`):** **€0 (MIT Open-Source)** — full zero-egress CLI & composite GitHub Action (`LSEC`, `LINV`, `LEUC` checks), SARIF 2.1.0 output, Markdown `$GITHUB_STEP_SUMMARY`, and SHA-256 / Ed25519 audit receipts on your own runner.
-- **EU Compliance Web Audits & APIs (GDPR, WCAG 2.2 / BFSG, NIS2/DORA):** [liebreichsoftware.com/pricing/](https://liebreichsoftware.com/pricing/) *(all prices are final prices per § 19 UStG, no VAT charged)*.
+- **EU Compliance Web Audits & APIs (GDPR, WCAG 2.2 / BFSG, NIS2/DORA):** [liebreichsoftware.com/pricing/](https://liebreichsoftware.com/pricing/) *(Steuerbefreiung für Kleinunternehmer gemäß § 19 UStG.)*.
 - **German `01.01.2027` E-Invoicing (`XRechnung 3.0.2` / `ZUGFeRD 2.3`):**
   - **Free Online RAM-Only Validator (German Server-RAM · up to 6 MB ZUGFeRD PDF / 2 MB XML · 0 disk storage) + 19 € Open-Source KoSIT v1.6.3 Report (§ 19 UStG final price):** [liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/)
   - **19 € Technical Single-Error Diagnosis (0 invoice upload · § 19 UStG final price):** [liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/#diagnose-ohne-rechnung](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/#diagnose-ohne-rechnung)

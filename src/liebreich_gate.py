@@ -25,6 +25,12 @@ from typing import Any, Iterable
 GATE_VERSION = "1.0.0"
 TOOL_NAME = "Liebreich Zero-Egress Security & EU Compliance Gate"
 TOOL_URI = "https://github.com/liebreich-software/zero-egress-compliance-gate"
+NIS2_CHECK_URL = "https://liebreichsoftware.com/tools/de/audit-beauftragen/?paket=nis2-199&src=gh-action"
+QUICK_FIX_39_URL = "https://liebreichsoftware.com/tools/de/audit-beauftragen/?paket=quick-fix-39&src=gh-action"
+FAIL_HINT_LINE = (
+    "Optional click-only help (zero auto-egress, Steuerbefreiung für Kleinunternehmer gemäß § 19 UStG.): "
+    f"Quick-Fix (€39) {QUICK_FIX_39_URL} | NIS2/Security Check (€199) {NIS2_CHECK_URL}"
+)
 SARIF_SCHEMA = "https://json.schemastore.org/sarif-2.1.0.json"
 
 MAX_FILE_BYTES = 2 * 1024 * 1024  # 2 MiB
@@ -1600,6 +1606,9 @@ def build_markdown_summary(report: ScanReport, max_rows: int = 50) -> str:
             lines.append(f"_Showing first {max_rows} of {len(report.findings)} findings; see SARIF output for full list._")
 
     lines.append("")
+    if report.decision != "PASS":
+        lines.append(f"> {FAIL_HINT_LINE}")
+        lines.append("")
     lines.append(f"_Generated offline by {TOOL_NAME} v{GATE_VERSION}._")
     return "\n".join(lines) + "\n"
 
@@ -1835,6 +1844,8 @@ def main(argv: list[str] | None = None) -> int:
         f"HIGH={report.counts['HIGH']} MEDIUM={report.counts['MEDIUM']} LOW={report.counts['LOW']} "
         f"receipt_sha256={receipt['attestation']['receipt_sha256']}"
     )
+    if report.decision != "PASS":
+        print(FAIL_HINT_LINE, file=sys.stderr)
     return 0 if report.decision == "PASS" else 1
 
 
