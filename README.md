@@ -1,5 +1,9 @@
 # Liebreich Zero-Egress Security & EU Compliance Gate
 
+[![EU CRA Art. 14 · Liebreich](https://liebreichsoftware.com/api/v1/badge.svg?kind=cra)](https://liebreichsoftware.com/tools/cra-sbom-check/)
+[![EU AI Act · Liebreich](https://liebreichsoftware.com/api/v1/badge.svg?kind=ai-act)](https://liebreichsoftware.com/tools/cra-sbom-check/)
+[![NIS2 / DORA Hygiene · Liebreich](https://liebreichsoftware.com/api/v1/badge.svg?kind=nis2)](https://liebreichsoftware.com/verify/)
+
 Deterministic, **100% zero-egress** GitHub Action (`action.yml`) and pure Python 3 standard-library CLI (`src/liebreich_gate.py`) that runs completely inside your GitHub Actions runner—zero source code or telemetry ever leaves your runner.
 
 Outputs on every Pull Request or push:
