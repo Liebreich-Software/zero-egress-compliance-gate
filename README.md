@@ -1,5 +1,7 @@
 # Liebreich Zero-Egress Security & EU Compliance Gate
 
+> **Quick copy:** `uses: Liebreich-Software/zero-egress-compliance-gate@v1` (release `v1.1.2`, 100% zero-egress, SARIF 2.1.0).
+
 [![EU CRA Art. 14 · Liebreich](https://liebreichsoftware.com/api/v1/badge.svg?kind=cra)](https://liebreichsoftware.com/tools/cra-sbom-check/)
 [![EU AI Act · Liebreich](https://liebreichsoftware.com/api/v1/badge.svg?kind=ai-act)](https://liebreichsoftware.com/tools/cra-sbom-check/)
 [![NIS2 / DORA Hygiene · Liebreich](https://liebreichsoftware.com/api/v1/badge.svg?kind=nis2)](https://liebreichsoftware.com/verify/)
@@ -36,7 +38,7 @@ jobs:
 
       - name: Run Liebreich Zero-Egress Gate
         id: liebreich
-        uses: liebreich-software/zero-egress-compliance-gate@v1
+        uses: Liebreich-Software/zero-egress-compliance-gate@v1
         with:
           path: "."
           fail-on: "high"
